@@ -1,0 +1,15 @@
+🩺 HealthGPT - Analysis Session
+Timestamp: 2025-10-13_19-22-29
+
+Transcribed Text:
+
+
+AI Analysis:
+{
+    "symptoms": [
+        "No speech detected"
+    ],
+    "medications": [
+        "N/A"
+    ]
+}
